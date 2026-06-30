@@ -19,8 +19,8 @@ Timing/execution breakdown reporting for pipeline performance diagnostics
 Tech Stack
 
 
-Python 3.x
-pandas, NumPy — data processing and vectorized calculations
+Python 3.x.
+pandas, NumPy — data processing and vectorized calculations.
 openpyxl — Excel report generation with embedded charts.
 
 
